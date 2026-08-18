@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="description" content="Portfolio de Mah Rokiatou Dite Koyan SANOGO, Développeuse Full Stack, Data Analyst et profil Systèmes d'Information à Bamako, Mali." />
+  <meta name="author" content="Mah Rokiatou Dite Koyan SANOGO" />
+  <meta name="keywords" content="Mah Rokiatou Dite Koyan SANOGO, Développeuse Full Stack, Data Analyst, Systèmes d'information, Bamako, Mali, Angular, PHP, MySQL, SQL, UML, Flutter, Spring Boot, Orange Digital Center, Coordination d'équipe" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mah Rokiatou Dite Koyan SANOGO | Développeuse Full Stack · Data Analyst" />
+  <meta property="og:description" content="Portfolio professionnel : développement applicatif, data analysis, systèmes d'information et coordination d'équipe." />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:image" content="./assets/images/profile.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mah Rokiatou Dite Koyan SANOGO | Développeuse Full Stack · Data Analyst" />
+  <meta name="twitter:description" content="Développement applicatif, data analysis et systèmes d'information." />
+
+  <title>Mah Rokiatou Dite Koyan SANOGO | Développeuse Full Stack · Data Analyst</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#accueil">Aller au contenu principal</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="header">
+    <div class="nav-shell">
+      <a href="#accueil" class="brand" aria-label="Accueil">
+        <span class="brand__mark">MKS</span>
+        <span class="brand__text">
+          <strong>Mah Rokiatou Dite Koyan SANOGO</strong>
+          <small>Développeuse Full Stack · Data Analyst</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigation principale">
+        <a href="#accueil" class="is-active">Accueil</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#experiences">Expériences</a>
+        <a href="#formation">Formation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-btn" href="https://wa.me/22377290512" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        </a>
+
+        <a class="btn btn--primary btn--small" href="assets/cv/CV_Mah_Rokiatou_Dite_Koyan_SANOGO.pdf" download="CV_Mah_Rokiatou_Dite_Koyan_SANOGO.pdf">
+          <i class="fa-solid fa-download" aria-hidden="true"></i>
+          CV
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="orb orb--one"></span>
+        <span class="orb orb--two"></span>
+        <span class="orb orb--three"></span>
+        <span class="grid-pattern"></span>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content reveal reveal--hero">
+          <p class="eyebrow">
+            <span></span>
+            Portfolio
+          </p>
+
+          <h1 id="hero-title">
+            Mah Rokiatou Dite Koyan <strong>SANOGO</strong>
+          </h1>
+
+          <p class="hero__role">
+            Développeuse Full Stack <em> & </em> Data Analyst
+          </p>
+
+          <p class="hero__text">
+            Je conçois des solutions numériques utiles, structurées et orientées métier.
+            Mon profil combine interfaces, logique applicative, bases de données,
+            systèmes d’information, analyse des données et coordination d’équipe.
+          </p>
+
+          <div class="hero__chips" aria-label="Positionnement professionnel">
+            <span><i class="fa-solid fa-layer-group"></i> Développement applicatif</span>
+            <span><i class="fa-solid fa-database"></i> Bases de données</span>
+            <span><i class="fa-solid fa-chart-line"></i> Data Analysis</span>
+            <span><i class="fa-solid fa-diagram-project"></i> Systèmes d’Information</span>
+            <span><i class="fa-solid fa-people-group"></i> Collaboration</span>
+          </div>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projets">
+              Voir mes projets
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+
+            <a class="btn btn--outline" href="#contact">
+              Me contacter
+            </a>
+          </div>
+
+        </div>
+
+        <div class="hero__visual reveal reveal--hero">
+          <figure class="portrait-card">
+            <div class="portrait-card__decor" aria-hidden="true"></div>
+
+            <img
+              src="./assets/images/profile.png?v=10"
+              alt="Portrait de Mah Rokiatou Dite Koyan SANOGO"
+              id="profilePhoto"
+              class="portrait-card__image"
+              width="720"
+              height="720"
+              decoding="async"
+            />
+
+            <div class="portrait-card__fallback" id="profileFallback" hidden>
+              <span>MKS</span>
+            </div>
+
+            <figcaption class="portrait-card__caption">
+              <span class="status-dot" aria-hidden="true"></span>
+              Bamako, Mali · Disponible pour projets applicatifs et data
+            </figcaption>
+          </figure>
+
+          <div class="floating-card floating-card--top">
+            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+            <div>
+              <strong>Full Stack</strong>
+              <span>Interface · logique applicative · données</span>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card--bottom">
+            <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+            <div>
+              <strong>Certifiée par ODC</strong>
+              <span>Développement Web et Mobile · 08 novembre 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK STRIP -->
+    <div class="stack-strip" aria-label="Technologies principales">
+      <div class="stack-track">
+        <span>JavaScript</span>
+        <span>PHP</span>
+        <span>Angular</span>
+        <span>Spring Boot</span>
+        <span>MySQL</span>
+        <span>SQL</span>
+        <span>Oracle</span>
+        <span>Flutter</span>
+        <span>Excel</span>
+        <span>UML</span>
+        <span>Linux</span>
+        <span>WordPress</span>
+
+        <span>JavaScript</span>
+        <span>PHP</span>
+        <span>Angular</span>
+        <span>Spring Boot</span>
+        <span>MySQL</span>
+        <span>SQL</span>
+        <span>Oracle</span>
+        <span>Flutter</span>
+        <span>Excel</span>
+        <span>UML</span>
+        <span>Linux</span>
+        <span>WordPress</span>
+      </div>
+    </div>
+
+    <!-- PROFIL : section conservée, mais retirée du menu -->
+    <section class="section" id="profil" aria-labelledby="profil-title">
+      <div class="container">
+        <div class="profile-grid">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span></span> Profil</p>
+
+            <h2 id="profil-title">Un profil hybride entre développement applicatif, data et systèmes d’information.</h2>
+
+            <p>
+              Élève ingénieure en informatique et étudiante en Management des Systèmes d’Information,
+              je suis orientée vers la création de solutions numériques fiables, utiles et compréhensibles
+              pour les utilisateurs.
+            </p>
+
+            <p>
+              Mon approche repose sur la compréhension du besoin métier, la conception d’interfaces,
+              la logique applicative, la gestion des données et la restitution d’informations utiles
+              à la décision.
+            </p>
+
+            <div class="proof-list">
+              <span><i class="fa-solid fa-check"></i> Conception et développement de solutions numériques</span>
+              <span><i class="fa-solid fa-check"></i> Bases de données et structuration de l’information</span>
+              <span><i class="fa-solid fa-check"></i> Analyse des besoins métier</span>
+              <span><i class="fa-solid fa-check"></i> Coordination d’équipe et communication</span>
+            </div>
+          </div>
+
+          <div class="profile-card reveal">
+            <span class="profile-card__tag">Signature professionnelle</span>
+
+            <h3>Concevoir. Structurer. Livrer.</h3>
+
+            <p>
+              Ma valeur ajoutée : comprendre un besoin, le traduire en solution technique,
+              organiser le travail et présenter clairement les résultats.
+            </p>
+
+            <div class="profile-card__metrics">
+              <div>
+                <strong>4+</strong>
+                <span>Axes de compétences : Développement, Data, SI, Coordination</span>
+              </div>
+
+              <div>
+                <strong>08 nov. 2024</strong>
+                <span>Certification Développement Web et Mobile — Orange Digital Center</span>
+              </div>
+
+              <div>
+                <strong>2025+</strong>
+                <span>Développement web professionnel chez Saitech Group</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+            <h3>Développement applicatif</h3>
+            <p>Conception d’interfaces, logique applicative, intégration, maintenance et amélioration continue.</p>
+          </article>
+
+          <article class="feature reveal">
+            <i class="fa-solid fa-database" aria-hidden="true"></i>
+            <h3>Bases de données</h3>
+            <p>MySQL, SQL, Oracle, structuration des données et exploitation fiable de l’information.</p>
+          </article>
+
+          <article class="feature reveal">
+            <i class="fa-solid fa-chart-column" aria-hidden="true"></i>
+            <h3>Data Analysis</h3>
+            <p>Analyse, reporting, indicateurs et présentation claire des données pour appuyer les décisions.</p>
+          </article>
+
+          <article class="feature reveal">
+            <i class="fa-solid fa-sitemap" aria-hidden="true"></i>
+            <h3>Systèmes d’Information</h3>
+            <p>Analyse des besoins, UML, processus métier et modélisation de solutions adaptées.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section class="section section--soft" id="competences" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow"><span></span> Compétences</p>
+
+          <h2 id="skills-title">Compétences techniques et transversales</h2>
+
+          <p>
+            Une base solide en développement full stack, complétée par la data,
+            les systèmes d’information et les compétences de collaboration projet.
+          </p>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card skill-card--primary reveal">
+            <div class="skill-card__icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>Développement Full Stack</h3>
+            <p>Conception d’interfaces, développement applicatif, intégration back-end et gestion de bases de données.</p>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+              <li>Angular</li>
+              <li>Spring Boot</li>
+              <li>Flutter</li>
+              <li>Dart</li>
+              <li>MySQL</li>
+              <li>API REST</li>
+              <li>Bootstrap</li>
+              <li>WordPress</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon"><i class="fa-solid fa-chart-column"></i></div>
+            <h3>Data Analysis & Reporting</h3>
+            <p>Exploitation des données, requêtes, reporting et indicateurs.</p>
+            <ul>
+              <li>Excel</li>
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>Oracle</li>
+              <li>Matlab</li>
+              <li>Nettoyage de données</li>
+              <li>Reporting</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon"><i class="fa-solid fa-diagram-project"></i></div>
+            <h3>Systèmes d’Information</h3>
+            <p>Analyse, modélisation et compréhension des processus métier.</p>
+            <ul>
+              <li>UML</li>
+              <li>Analyse des besoins</li>
+              <li>Modélisation</li>
+              <li>Processus métier</li>
+              <li>Documentation</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon"><i class="fa-solid fa-network-wired"></i></div>
+            <h3>Systèmes & Réseaux</h3>
+            <p>Environnements systèmes, réseaux et notions d’administration.</p>
+            <ul>
+              <li>Linux</li>
+              <li>Ubuntu</li>
+              <li>Windows</li>
+              <li>TCP/IP</li>
+              <li>OSI</li>
+              <li>DNS</li>
+              <li>BIND9</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__icon"><i class="fa-solid fa-pen-nib"></i></div>
+            <h3>Outils & Productivité</h3>
+            <p>Outils utiles pour développer, documenter, présenter et collaborer efficacement.</p>
+            <ul>
+              <li>VS Code</li>
+              <li>IntelliJ IDEA</li>
+              <li>Canva</li>
+              <li>Figma</li>
+              <li>Word</li>
+              <li>PowerPoint</li>
+              <li>Zoom</li>
+              <li>Google Meet</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--lead reveal">
+            <div class="skill-card__icon"><i class="fa-solid fa-people-group"></i></div>
+            <h3>Coordination & collaboration</h3>
+            <p>Compétences utiles pour travailler efficacement en équipe et organiser les tâches.</p>
+            <ul>
+              <li>Coordination d’équipe</li>
+              <li>Répartition des tâches</li>
+              <li>Gestion des priorités</li>
+              <li>Communication claire</li>
+              <li>Prise de décision</li>
+              <li>Suivi de planning</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="section" id="projets" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="projects-top reveal">
+          <div class="section-head">
+            <p class="eyebrow"><span></span> Réalisations</p>
+
+            <h2 id="projects-title">Projets phares</h2>
+
+            <p>
+              Des projets qui montrent ma polyvalence : développement applicatif,
+              bases de données, systèmes d’information, data et réseaux.
+            </p>
+          </div>
+
+          <div class="filters" role="group" aria-label="Filtrer les projets">
+            <button class="filter-btn is-active" type="button" data-filter="all">Tous</button>
+            <button class="filter-btn" type="button" data-filter="dev">Dev</button>
+            <button class="filter-btn" type="button" data-filter="data">Data</button>
+            <button class="filter-btn" type="button" data-filter="si">SI</button>
+            <button class="filter-btn" type="button" data-filter="network">Réseaux</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectsGrid">
+          <article class="project-card reveal" data-category="dev si">
+            <div class="project-card__media is-dev">
+              <span>01</span>
+              <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+            </div>
+
+            <div class="project-card__body">
+              <p class="project-card__cat">Développement · SI</p>
+
+              <h3>Application de gestion logistique</h3>
+
+              <p>
+                Conception et mise en place d’une application de gestion logistique
+                pour améliorer le suivi et l’organisation des opérations.
+              </p>
+
+              <ul class="tags">
+                <li>Angular</li>
+                <li>Analyse</li>
+                <li>Gestion</li>
+              </ul>
+
+              <button
+                class="project-card__link js-project"
+                type="button"
+                data-title="Application de gestion logistique"
+                data-subtitle="Systèmes d’information · Angular"
+                data-desc="Projet orienté systèmes d’information : analyse du besoin, structuration des fonctionnalités et développement d’une application de gestion logistique avec Angular."
+                data-tags="Angular,Systèmes d'information,Analyse des besoins,Application web"
+              >
+                Voir détails <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="dev data">
+            <div class="project-card__media is-web">
+              <span>02</span>
+              <i class="fa-solid fa-globe" aria-hidden="true"></i>
+            </div>
+
+            <div class="project-card__body">
+              <p class="project-card__cat">Web · Database</p>
+
+              <h3>Site Web dynamique de MUSCOA</h3>
+
+              <p>
+                Réalisation d’un site web dynamique avec une base de données
+                pour faciliter la gestion et la publication de contenus.
+              </p>
+
+              <ul class="tags">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>Bootstrap</li>
+                <li>WordPress</li>
+              </ul>
+
+              <button
+                class="project-card__link js-project"
+                type="button"
+                data-title="Site Web dynamique de MUSCOA"
+                data-subtitle="PHP · MySQL · Bootstrap · WordPress"
+                data-desc="Réalisation d’un site web dynamique intégrant PHP, MySQL, Bootstrap et WordPress. Le projet met en avant la création d’une solution web connectée à une base de données."
+                data-tags="PHP,MySQL,Bootstrap,WordPress,Développement web"
+              >
+                Voir détails <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="data">
+            <div class="project-card__media is-data">
+              <span>03</span>
+              <i class="fa-solid fa-chart-pie" aria-hidden="true"></i>
+            </div>
+
+            <div class="project-card__body">
+              <p class="project-card__cat">Data Analysis</p>
+
+              <h3>Analyse & exploitation des données</h3>
+
+              <p>
+                Projet de démonstration autour de la collecte, préparation,
+                analyse et présentation de données utiles à la décision.
+              </p>
+
+              <ul class="tags">
+                <li>Excel</li>
+                <li>SQL</li>
+                <li>Reporting</li>
+              </ul>
+
+              <button
+                class="project-card__link js-project"
+                type="button"
+                data-title="Analyse & exploitation des données"
+                data-subtitle="Excel · SQL · Reporting"
+                data-desc="Démarche data : collecte, nettoyage, organisation, analyse et restitution des informations sous forme d’indicateurs compréhensibles pour faciliter la prise de décision."
+                data-tags="Excel,SQL,Data Analysis,Reporting,Indicateurs"
+              >
+                Voir détails <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="network">
+            <div class="project-card__media is-network">
+              <span>04</span>
+              <i class="fa-solid fa-server" aria-hidden="true"></i>
+            </div>
+
+            <div class="project-card__body">
+              <p class="project-card__cat">Systèmes · Réseaux</p>
+
+              <h3>Serveur DNS sous Linux</h3>
+
+              <p>
+                Intégration d’un serveur DNS sous Linux avec BIND9
+                dans un réseau informatique d’entreprise.
+              </p>
+
+              <ul class="tags">
+                <li>Linux</li>
+                <li>BIND9</li>
+                <li>DNS</li>
+              </ul>
+
+              <button
+                class="project-card__link js-project"
+                type="button"
+                data-title="Serveur DNS sous Linux"
+                data-subtitle="Linux · DNS · BIND9"
+                data-desc="Mise en place d’un serveur de résolution de noms de domaine avec BIND9 sous Linux, dans un contexte réseau d’entreprise."
+                data-tags="Linux,BIND9,DNS,Réseaux,Système"
+              >
+                Voir détails <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPÉRIENCES -->
+    <section class="section section--soft" id="experiences" aria-labelledby="experiences-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow"><span></span> Parcours</p>
+
+          <h2 id="experiences-title">Expériences professionnelles</h2>
+
+          <p>
+            Un parcours qui associe développement web, communication,
+            organisation de l’information et contribution à des projets numériques.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+
+            <div class="timeline-card timeline-card--current">
+              <div class="timeline-card__top">
+                <div>
+                  <span class="badge">Expérience actuelle</span>
+                  <h3>Développeuse Web</h3>
+                  <p class="company"><i class="fa-solid fa-building"></i> Saitech Group</p>
+                </div>
+
+                <time datetime="2025-05-17">17 mai 2025 — Présent</time>
+              </div>
+
+              <ul>
+                <li>Développement et amélioration de solutions web selon les besoins projets.</li>
+                <li>Intégration d’interfaces, maintenance, corrections et optimisation.</li>
+                <li>Collaboration avec l’équipe sur l’analyse, les tests et la livraison.</li>
+                <li>Renforcement de l’expérience terrain en développement web professionnel.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+
+            <div class="timeline-card">
+              <div class="timeline-card__top">
+                <div>
+                  <span class="badge badge--soft">Communication & information</span>
+                  <h3>Community Manager</h3>
+                  <p class="company"><i class="fa-solid fa-people-group"></i> Women Tech Mali</p>
+                </div>
+
+                <time datetime="2022">2022 — Juil. 2024</time>
+              </div>
+
+              <ul>
+                <li>Gestion de la stratégie de communication.</li>
+                <li>Collecte, traitement et diffusion des informations.</li>
+                <li>Gestion des canaux de communication et animation de groupes.</li>
+                <li>Développement de compétences en organisation, synthèse et coordination.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+
+            <div class="timeline-card">
+              <div class="timeline-card__top">
+                <div>
+                  <span class="badge badge--soft">Stage</span>
+                  <h3>Développement d’Applications Web</h3>
+                  <p class="company"><i class="fa-solid fa-laptop-code"></i> NG-SYSTEM</p>
+                </div>
+
+                <time datetime="2021">2021</time>
+              </div>
+
+              <ul>
+                <li>Participation à des travaux de développement web.</li>
+                <li>Découverte du cycle de réalisation d’une application.</li>
+                <li>Renforcement des bases techniques en environnement professionnel.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMATION -->
+    <section class="section" id="formation" aria-labelledby="formation-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span></span> Formation</p>
+
+          <h2 id="formation-title">Formation académique & professionnelle</h2>
+        </div>
+
+        <div class="education-grid">
+          <div class="education-list reveal">
+            <article>
+              <time datetime="2021">2021 — Présent</time>
+              <h3>Master en Management des Systèmes d’Information</h3>
+              <p>ENI-ABT</p>
+            </article>
+
+            <article>
+              <time datetime="2018">2018 — 2021</time>
+              <h3>Licence Générale en Génie Informatique et Télécommunication</h3>
+              <p>ENI-ABT</p>
+            </article>
+
+            <article>
+              <time datetime="2017">2014 — 2017</time>
+              <h3>Baccalauréat Sciences Exactes</h3>
+              <p>Lycée Prosper Kamara — Mention Assez Bien</p>
+            </article>
+          </div>
+
+          <div class="side-info reveal">
+            <h3>Formations professionnelles</h3>
+
+            <div class="mini-card mini-card--highlight">
+              <time datetime="2024-11-08">08 novembre 2024</time>
+              <strong>Certification Développement Web et Mobile</strong>
+              <span>Orange Digital Center / Orange Digital Kalanso</span>
+            </div>
+
+            <div class="mini-card">
+              <time datetime="2022">2022</time>
+              <strong>Programmation Web</strong>
+              <span>SoloLearn</span>
+            </div>
+
+            <h3>Langues</h3>
+
+            <div class="tags tags--plain">
+              <span>Français — Aisance</span>
+              <span>Bambara — Aisance</span>
+              <span>Anglais — Moyen</span>
+            </div>
+
+            <h3>Engagement associatif</h3>
+
+            <div class="mini-card mini-card--icon">
+              <i class="fa-brands fa-linux"></i>
+              <div>
+                <strong>Responsable Formation</strong>
+                <span>AMULL — Association Malienne des Utilisateurs de Linux et de Logiciels Libres</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-box__content">
+            <p class="eyebrow eyebrow--light"><span></span> Contact</p>
+
+            <h2 id="contact-title">Discutons d’un projet applicatif ou data.</h2>
+
+            <p>
+              Vous recherchez une développeuse full stack avec une sensibilité data,
+              capable de comprendre les besoins métier, de travailler en équipe
+              et de contribuer à des solutions utiles ? Échangeons.
+            </p>
+
+            <div class="contact-actions">
+              <a class="btn btn--gold" href="mailto:mahrokiatou9160@gmail.com">
+                <i class="fa-solid fa-paper-plane"></i>
+                Envoyer un email
+              </a>
+
+              <a class="btn btn--light" href="https://wa.me/22377290512" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp
+              </a>
+
+              <button class="btn btn--ghost-light" type="button" id="copyEmail" data-email="mahrokiatou9160@gmail.com">
+                <i class="fa-solid fa-copy"></i>
+                Copier l’email
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-cards">
+            <a href="mailto:mahrokiatou9160@gmail.com" class="contact-card">
+              <i class="fa-solid fa-envelope"></i>
+              <span>
+                <small>Email</small>
+                <strong>mahrokiatou9160@gmail.com</strong>
+              </span>
+            </a>
+
+            <a href="tel:+22377290512" class="contact-card">
+              <i class="fa-solid fa-phone"></i>
+              <span>
+                <small>Téléphone</small>
+                <strong>+223 77 29 05 12</strong>
+              </span>
+            </a>
+
+            <div class="contact-card contact-card--static">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>
+                <small>Localisation</small>
+                <strong>Bamako, Mali</strong>
+              </span>
+            </div>
+
+            <a href="assets/cv/CV_Mah_Rokiatou_Dite_Koyan_SANOGO.pdf" download="CV_Mah_Rokiatou_Dite_Koyan_SANOGO.pdf" class="contact-card">
+              <i class="fa-solid fa-file-arrow-down"></i>
+              <span>
+                <small>CV</small>
+                <strong>Télécharger mon CV</strong>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL PROJET -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+
+    <div class="modal__panel" role="document">
+      <button class="modal__close" type="button" data-close-modal aria-label="Fermer la fenêtre">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <p class="modal__subtitle" id="modalSubtitle"></p>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+      <div class="modal__tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#accueil" class="footer-logo">Mah Rokiatou Dite Koyan SANOGO</a>
+        <p>Développeuse Full Stack · Data Analyst · Systèmes d’Information</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigation pied de page">
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#experiences">Expériences</a>
+        <a href="#formation">Formation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="mailto:mahrokiatou9160@gmail.com" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+
+        <a href="https://wa.me/22377290512" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="assets/cv/CV_Mah_Rokiatou_Dite_Koyan_SANOGO.pdf" download="CV_Mah_Rokiatou_Dite_Koyan_SANOGO.pdf" aria-label="Télécharger le CV">
+          <i class="fa-solid fa-download"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> — Tous droits réservés.</p>
+      <a href="#accueil">Retour en haut <i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Retour en haut">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
